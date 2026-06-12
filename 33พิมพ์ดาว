@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    /* เปลี่ยนเป็นโทนม่วง-น้ำเงิน ขยับนุ่มนวลขึ้น */
+    background: linear-gradient(-45deg, #2e1a47, #4a00e0, #8e2de2, #1f4068);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+    color: #f4f4f4; /* ปรับสีตัวอักษรให้อ่านง่ายบนพื้นหลังเข้ม */
+}
+
+/* พื้นหลังเคลื่อนไหว */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    /* เปลี่ยนทางสีจากน้ำเงินไปม่วง */
+    background: linear-gradient(90deg, #4a00e0, #8e2de2);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    /* ปรับเป็นกล่องสีขาวโปร่งแสงแบบกระจก (Glassmorphism) */
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    /* เปลี่ยนเงาเป็นออร่าสีม่วง */
+    box-shadow: 0 0 20px rgba(142, 45, 226, 0.4);
+    animation: fadeUp 1s ease;
+    transition: all 0.3s ease;
+    color: #333; /* ให้ตัวอักษรใน section เป็นสีเข้มเพื่อให้อ่านง่าย */
+}
+
+section:hover {
+    transform: scale(1.03);
+    /* เงาตอน hover จะชัดขึ้น */
+    box-shadow: 0 0 30px rgba(74, 0, 224, 0.6);
+}
+
+h2 {
+    color: #4a00e0; /* หัวข้อหลักสีน้ำเงินเข้ม */
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+.project h3 {
+    margin: 0 0 10px;
+    color: #8e2de2; /* หัวข้อย่อยสีม่วงสว่าง */
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    /* แถบด้านล่างไล่สีม่วงไปน้ำเงิน */
+    background: linear-gradient(90deg, #8e2de2, #4a00e0);
+    color: white;
+    margin-top: 20px;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
